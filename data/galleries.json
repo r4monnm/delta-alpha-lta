@@ -428,6 +428,10 @@
     "headline": "Community *Service*",
     "photos": [
       {
+        "src": "/images/media/community-service/16.jpg",
+        "alt": "Sisters in winter coats linking hands beside a fence"
+      },
+      {
         "src": "/images/media/community-service/01.jpg",
         "alt": "Three sisters visiting with four older women in a community room"
       },
@@ -486,10 +490,6 @@
       {
         "src": "/images/media/community-service/15.jpg",
         "alt": "Three photos of sisters stretching, running and posing at a road race"
-      },
-      {
-        "src": "/images/media/community-service/16.jpg",
-        "alt": "Sisters in winter coats linking hands beside a fence"
       }
     ]
   },
