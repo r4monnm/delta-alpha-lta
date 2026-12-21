@@ -1,0 +1,1345 @@
+[
+  {
+    "slug": "founding-line",
+    "kind": "founding",
+    "number": null,
+    "name": "The Nine Muses",
+    "date": "April 10, 2005",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/founding-line/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Marilynn De La Cruz",
+        "letter": "C",
+        "major": "Spanish",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Dominican",
+        "photo": "/images/sisters/founding-line/marilynn-de-la-cruz.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Dr. Sandra Sosa-Carlin",
+        "letter": "D",
+        "major": "Child and Family Development",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "M.Ed. in Professional Counseling; Ed.S. in School Counseling; Ed.D. in Professional Counseling and Supervision",
+        "ethnicity": "Puerto Rican",
+        "photo": "/images/sisters/founding-line/dr-sandra-sosa-carlin.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Linda Garcia",
+        "letter": "R",
+        "major": "Nutritional Science",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "Physicians Asst. School at University of Iowa- Carver College of Medicine",
+        "ethnicity": "Colombian",
+        "photo": "/images/sisters/founding-line/linda-garcia.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Pia Duprat",
+        "letter": "C",
+        "major": "Child and Family Development",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Puerto Rican & Argentinian",
+        "photo": "/images/sisters/founding-line/pia-duprat.png"
+      },
+      {
+        "number": 5,
+        "name": "Ashley Reagin",
+        "letter": "V",
+        "major": "Psychology & Advertising",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Caucasian",
+        "photo": "/images/sisters/founding-line/ashley-reagin.jpg"
+      },
+      {
+        "number": 6,
+        "name": "Cristina Ruiz",
+        "letter": "A",
+        "major": null,
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": null,
+        "photo": null
+      },
+      {
+        "number": 7,
+        "name": "Derdlim \"Didi\" Henry",
+        "letter": "E",
+        "major": "Journalism",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "M.S. in Internet Marketing",
+        "ethnicity": "Puerto Rican",
+        "photo": "/images/sisters/founding-line/derdlim-didi-henry.jpg"
+      },
+      {
+        "number": 8,
+        "name": "Vanessa Queen",
+        "letter": "E",
+        "major": "International Business",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Colombian",
+        "photo": "/images/sisters/founding-line/vanessa-queen.png"
+      },
+      {
+        "number": 9,
+        "name": "Rachel Moreno-Williams",
+        "letter": "D",
+        "major": "Cellular Biology and Spanish",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican/Irish",
+        "photo": "/images/sisters/founding-line/rachel-moreno-williams.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-1",
+    "kind": "line",
+    "number": 1,
+    "name": "The Seven Wonders",
+    "date": "March 5, 2006",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-1/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Natalia Suarez",
+        "letter": "M",
+        "major": "Biology",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "Masters of Business Administration",
+        "ethnicity": "Colombian",
+        "photo": "/images/sisters/line-1/natalia-suarez.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Iyali Ruiz",
+        "letter": "E",
+        "major": "Business Administration",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-1/iyali-ruiz.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Karla Hernandez",
+        "letter": "S",
+        "major": "Business Management",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-1/karla-hernandez.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Zuhai Rivera",
+        "letter": "I",
+        "major": "Political Science",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Puerto Rican",
+        "photo": "/images/sisters/line-1/zuhai-rivera.jpg"
+      },
+      {
+        "number": 5,
+        "name": "Erendira Casas-LaBudde",
+        "letter": "C",
+        "major": "Consumer Economics",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-1/erendira-casas-labudde.jpg"
+      },
+      {
+        "number": 6,
+        "name": "Claudia Caycho-Acosta",
+        "letter": "F",
+        "major": "Int'l Affairs & Latin American & Caribbean Studies",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "Juris Doctorate Candidate",
+        "ethnicity": "Peruvian",
+        "photo": "/images/sisters/line-1/claudia-caycho-acosta.jpg"
+      },
+      {
+        "number": 7,
+        "name": "Daniela Rubio",
+        "letter": "A",
+        "major": "Int'l Affairs & Latin American & Caribbean Studies",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "MEd in Educational Administration and Policy",
+        "ethnicity": "Venezuelan",
+        "photo": "/images/sisters/line-1/daniela-rubio.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-2",
+    "kind": "line",
+    "number": 2,
+    "name": "Femmes Fatales",
+    "date": "April 14, 2007",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-2/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Noemi Pavon",
+        "letter": "V",
+        "major": "Spanish",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Dominican & Ecuadorean",
+        "photo": "/images/sisters/line-2/noemi-pavon.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Alexandra Malautea",
+        "letter": "D",
+        "major": "Child Family Development & Psychology",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Chilean & Ecuadorean",
+        "photo": "/images/sisters/line-2/alexandra-malautea.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Amanda Aguirre",
+        "letter": "E",
+        "major": "Accounting",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-2/amanda-aguirre.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Jessica Santana",
+        "letter": "C",
+        "major": "Management",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Colombian",
+        "photo": "/images/sisters/line-2/jessica-santana.jpg"
+      },
+      {
+        "number": 5,
+        "name": "Angela Zapata",
+        "letter": "I",
+        "major": "Political Science & Criminal Justice",
+        "minor": "Portuguese",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Colombian",
+        "photo": "/images/sisters/line-2/angela-zapata.jpg"
+      },
+      {
+        "number": 6,
+        "name": "Casey Ushakov",
+        "letter": "F",
+        "major": "Romance Languages",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Caucasian",
+        "photo": "/images/sisters/line-2/casey-ushakov.jpg"
+      },
+      {
+        "number": 7,
+        "name": "Janay Stargell",
+        "letter": "P",
+        "major": "Broadcast Journalism & Criminal Justice",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "African American & Panamanian",
+        "photo": "/images/sisters/line-2/janay-stargell.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-3",
+    "kind": "line",
+    "number": 3,
+    "name": "Organized Chaos",
+    "date": "March 8, 2008",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-3/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Brittni Henry",
+        "letter": "P",
+        "major": "Sociology",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "MHA-Ph.D. in Healthcare Administration",
+        "ethnicity": "African American",
+        "photo": "/images/sisters/line-3/brittni-henry.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Itzel Rivera",
+        "letter": "M",
+        "major": "Real Estate & Management",
+        "minor": "Spanish",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-3/itzel-rivera.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Annette Alarcón-Clark",
+        "letter": "D",
+        "major": "Sociology",
+        "minor": "Spanish",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Guatemalan",
+        "photo": "/images/sisters/line-3/annette-alarcon-clark.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Cynthia Garcia",
+        "letter": "S",
+        "major": "Biology",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Dominican",
+        "photo": "/images/sisters/line-3/cynthia-garcia.jpg"
+      },
+      {
+        "number": 5,
+        "name": "Kaysa Rodrigues",
+        "letter": "O",
+        "major": "Biological Science",
+        "minor": "Spanish",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Brazilian",
+        "photo": "/images/sisters/line-3/kaysa-rodrigues.jpg"
+      },
+      {
+        "number": 6,
+        "name": "Adrianna Samaniego",
+        "letter": "I",
+        "major": "Business Administration & Finance",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-3/adrianna-samaniego.jpg"
+      },
+      {
+        "number": 7,
+        "name": "Dr. Veronica Crawford",
+        "letter": "E",
+        "major": "Psychology",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "M.Ed. in Community Counseling; IP-Ph.D. in Counseling Psychology",
+        "ethnicity": "African American",
+        "photo": "/images/sisters/line-3/dr-veronica-crawford.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-4",
+    "kind": "line",
+    "number": 4,
+    "name": "Shades of Relentlessness",
+    "date": "March 8, 2009",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-4/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Arilisa Heredia",
+        "letter": "C",
+        "major": "Management Information Systems",
+        "minor": "Spanish",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Cuban/Dominican",
+        "photo": "/images/sisters/line-4/arilisa-heredia.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Mayra Star",
+        "letter": "F",
+        "major": "Biology/ Pre-Med",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "Cytopathology at the University of Tennessee's Health Science Center",
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-4/mayra-star.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Melissa Chavez",
+        "letter": "S",
+        "major": "Economics",
+        "minor": "Anthropology",
+        "certificate": null,
+        "postGrad": "Early Childhood Education",
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-4/melissa-chavez.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Juliana Suarez",
+        "letter": "A",
+        "major": "Marketing",
+        "minor": "English",
+        "certificate": null,
+        "postGrad": "MBA Candidate at the University of Chicago Booth School of Business",
+        "ethnicity": "Colombian",
+        "photo": "/images/sisters/line-4/juliana-suarez.jpg"
+      },
+      {
+        "number": 5,
+        "name": "Keshia Esteras",
+        "letter": "D",
+        "major": "Computer Science",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Puerto Rican",
+        "photo": "/images/sisters/line-4/keshia-esteras.jpg"
+      },
+      {
+        "number": 6,
+        "name": "Denisse Morgado",
+        "letter": "S",
+        "major": "International Business",
+        "minor": "French",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Puerto Rican",
+        "photo": "/images/sisters/line-4/denisse-morgado.jpg"
+      },
+      {
+        "number": 7,
+        "name": "Alexandra Hernandez",
+        "letter": "I",
+        "major": "Theatre / Set Design",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Puerto Rican/ Irish/ Italian",
+        "photo": "/images/sisters/line-4/alexandra-hernandez.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-5",
+    "kind": "line",
+    "number": 5,
+    "name": "Fortress of Divinity",
+    "date": "March 28, 2010",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-5/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Luciana Pinto",
+        "letter": "D",
+        "major": "Business Management/ International Business",
+        "minor": "Spanish",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Peruvian",
+        "photo": "/images/sisters/line-5/luciana-pinto.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Deborah Velazquez",
+        "letter": "C",
+        "major": "Business Management/ Marketing",
+        "minor": "French",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-5/deborah-velazquez.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Maria Martinez",
+        "letter": "I",
+        "major": "Communication Sciences and Disorders",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Cuban/Puerto Rican/Caucasian",
+        "photo": "/images/sisters/line-5/maria-martinez.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Ivania Juarez",
+        "letter": "D",
+        "major": "Foreign Language Education / Spanish",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Honduran",
+        "photo": "/images/sisters/line-5/ivania-juarez.jpg"
+      },
+      {
+        "number": 5,
+        "name": "Chantelle Grace",
+        "letter": "F",
+        "major": "Social Studies Education",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "M.Ed. Social Studies Education, PhD Educational Theory and Practice",
+        "ethnicity": "Puerto Rican",
+        "photo": "/images/sisters/line-5/chantelle-grace.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-6",
+    "kind": "line",
+    "number": 6,
+    "name": "The Bare Essentials",
+    "date": "October 24, 2010",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-6/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Sandy Lemus",
+        "letter": "S",
+        "major": "Psychology & Advertising",
+        "minor": "Consumer Economics",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Salvadoran",
+        "photo": "/images/sisters/line-6/sandy-lemus.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Jenny Chapple",
+        "letter": "A",
+        "major": "Foreign Language Education & Spanish",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "M.Ed. in Foreign Language Education & TESOL",
+        "ethnicity": "Puerto Rican/Colombian",
+        "photo": "/images/sisters/line-6/jenny-chapple.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Paloma Baldovinos",
+        "letter": "T",
+        "major": "International Affairs & Anthropology",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-6/paloma-baldovinos.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-7",
+    "kind": "line",
+    "number": 7,
+    "name": "La Fourtaleza Eterna",
+    "date": "October 22, 2011",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-7/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Sandra Perez",
+        "letter": "A",
+        "major": "Management Informational Systems/Pre-Business",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-7/sandra-perez.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Sonia Zavala",
+        "letter": "A",
+        "major": "Biology/Pre-Med",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-7/sonia-zavala.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Diana Valdovinos",
+        "letter": "O",
+        "major": "Psychology / Criminal Justice",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-7/diana-valdovinos.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Wendy Teo",
+        "letter": "I",
+        "major": "Social Work",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Guatemalan",
+        "photo": "/images/sisters/line-7/wendy-teo.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-8",
+    "kind": "line",
+    "number": 8,
+    "name": "The Incandescent Souls of Infinity",
+    "date": "March 23, 2013",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-8/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Jazmine Medrano",
+        "letter": "V",
+        "major": "Consumer Foods",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "MPH in Community Health Practice",
+        "ethnicity": "Salvadoran",
+        "photo": "/images/sisters/line-8/jazmine-medrano.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Adriana Booker",
+        "letter": "P",
+        "major": "Communication Studies",
+        "minor": "New Media",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Colombian/ African American",
+        "photo": "/images/sisters/line-8/adriana-booker.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Adriana Vicuna",
+        "letter": "F",
+        "major": "Digital & Broadcast Journalism / Spanish",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Peruvian",
+        "photo": "/images/sisters/line-8/adriana-vicuna.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Jasmin Severino",
+        "letter": "I",
+        "major": "Political Science/ Spanish Literature",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": "J.D./Tax LL.M.",
+        "ethnicity": "Dominican",
+        "photo": "/images/sisters/line-8/jasmin-severino.jpg"
+      },
+      {
+        "number": 5,
+        "name": "Marina Perez",
+        "letter": "I",
+        "major": "Economics",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-8/marina-perez.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-9",
+    "kind": "line",
+    "number": 9,
+    "name": "La Fuerza Intocable",
+    "date": "March 29, 2014",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-9/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Genesis Aguilar",
+        "letter": "A",
+        "major": "Mathematics",
+        "minor": "French",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Guatemalan",
+        "photo": "/images/sisters/line-9/genesis-aguilar.png"
+      },
+      {
+        "number": 2,
+        "name": "Danhely Cruz",
+        "letter": "T",
+        "major": "Psychology",
+        "minor": "Spanish",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-9/danhely-cruz.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Natalia Montalvo-Ayala",
+        "letter": "N",
+        "major": "Human Development & Family Science",
+        "minor": "Spanish",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Puerto Rican",
+        "photo": "/images/sisters/line-9/natalia-montalvo-ayala.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-10",
+    "kind": "line",
+    "number": 10,
+    "name": "The Dual Essence",
+    "date": "October 25, 2015",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-10/group.png",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Rosalinda Ramirez",
+        "letter": "D",
+        "major": "IDS Animation",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-10/rosalinda-ramirez.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Jessica Acosta",
+        "letter": "A",
+        "major": "German",
+        "minor": null,
+        "certificate": "Computer Science",
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-10/jessica-acosta.png"
+      }
+    ]
+  },
+  {
+    "slug": "line-11",
+    "kind": "line",
+    "number": 11,
+    "name": "The Alluring Autonomy",
+    "date": "April 23, 2016",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-11/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Maria Ingrid Mejia",
+        "letter": "S",
+        "major": "Psychology, Pre-medicine",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Bolivian/ Guatemalan",
+        "photo": "/images/sisters/line-11/maria-ingrid-mejia.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-12",
+    "kind": "line",
+    "number": 12,
+    "name": "The Unforgettable Transcendence",
+    "date": "April 15, 2017",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-12/group.png",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Anita Guevara",
+        "letter": "E",
+        "major": "Social Work",
+        "minor": "Student Affairs & Spanish",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Ecuadorian/ Salvadoran/American",
+        "photo": "/images/sisters/line-12/anita-guevara.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Xiomara Magana",
+        "letter": "O",
+        "major": "Pharmaceutical Sciences",
+        "minor": "N/A",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Salvadoran",
+        "photo": "/images/sisters/line-12/xiomara-magana.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-13",
+    "kind": "line",
+    "number": 13,
+    "name": "Las Guerreras Invencibles",
+    "date": "November 11, 2017",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-13/group.png",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Flora Chanda",
+        "letter": "R",
+        "major": "Biology and Ecology",
+        "minor": null,
+        "certificate": "Peace Corp",
+        "postGrad": null,
+        "ethnicity": "Bengali-American",
+        "photo": "/images/sisters/line-13/flora-chanda.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Kimberly Lopez",
+        "letter": "A",
+        "major": "International Affairs",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-13/kimberly-lopez.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-14",
+    "kind": "line",
+    "number": 14,
+    "name": "La Solombría Sencilla y Exitosa",
+    "date": "April 30, 2021",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-14/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Ashley Cintron",
+        "letter": "R",
+        "major": "Elementary Education",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Puerto Rican",
+        "photo": "/images/sisters/line-14/ashley-cintron.png"
+      }
+    ]
+  },
+  {
+    "slug": "line-15",
+    "kind": "line",
+    "number": 15,
+    "name": "El Espíritu de Evolución y Elegancia",
+    "date": "November 7, 2021",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-15/group.png",
+    "homePhoto": "/images/sisters/line-15/group-home.jpg",
+    "sisters": [
+      {
+        "number": 3,
+        "name": "Manuela Perdomo",
+        "letter": "A",
+        "major": "Psychology",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Colombian & Uruguayan",
+        "photo": "/images/sisters/line-15/manuela-perdomo.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Tania Rios",
+        "letter": "V",
+        "major": "Agriculture Education (emphasis in Extension)",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-15/tania-rios.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-16",
+    "kind": "line",
+    "number": 16,
+    "name": "La Alma Resiliente",
+    "date": "November 11, 2023",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-16/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Kayla Valencia",
+        "letter": "I",
+        "major": "Financial Planning",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-16/kayla-valencia.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-17",
+    "kind": "line",
+    "number": 17,
+    "name": "The Fierce and Fabulous Four",
+    "date": "April 6, 2024",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-17/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Brenda Martinez",
+        "letter": "M",
+        "major": "Business Management",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-17/brenda-martinez.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Elizabeth Lora",
+        "letter": "S",
+        "major": "Political Science & International Affairs",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-17/elizabeth-lora.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Denise Garcia",
+        "letter": "V",
+        "major": "Environmental Health, Pre-med",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican & Guatemalan",
+        "photo": "/images/sisters/line-17/denise-garcia.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Julia Martinez",
+        "letter": "C",
+        "major": "Ecology",
+        "minor": "Geography",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-17/julia-martinez.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-18",
+    "kind": "line",
+    "number": 18,
+    "name": "The Everlasting Ethereal Three",
+    "date": "November 8, 2024",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-18/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Daisy Aelia Villalpando",
+        "letter": "R",
+        "major": "Risk Management & Insurance",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-18/daisy-aelia-villalpando-portrait.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Samantha Vasquez",
+        "letter": "A",
+        "major": "Political Science & International Affairs",
+        "minor": "Law Jurisprudence, and the State, International Human Rights and Security",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-18/samantha-vasquez-portrait.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Deylin Colocho-Pleitez",
+        "letter": "D",
+        "major": "Neuroscience",
+        "minor": "Biology",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Salvadoran",
+        "photo": "/images/sisters/line-18/deylin-colocho-pleitez-portrait.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-19",
+    "kind": "line",
+    "number": 19,
+    "name": "Lazos de Luz Celestial",
+    "date": "March 22, 2025",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-19/group.png",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Koraima Fuentes Benitez",
+        "letter": "P",
+        "major": "Biomedical Physiology",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Salvadoran",
+        "photo": "/images/sisters/line-19/koraima-fuentes-benitez.png"
+      },
+      {
+        "number": 2,
+        "name": "Emma Edenhofer Aldebol",
+        "letter": "A",
+        "major": "Social Entrepreneurship and Fashion Merchandising",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Puerto Rican",
+        "photo": "/images/sisters/line-19/emma-edenhofer-aldebol.png"
+      }
+    ]
+  },
+  {
+    "slug": "line-20",
+    "kind": "line",
+    "number": 20,
+    "name": "La Esperanza Divina",
+    "date": "November 8, 2025",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-20/group.jpg",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Itandehui Cruz",
+        "letter": "G",
+        "major": "Business Management, Marketing, and Co-International Business",
+        "minor": "Sports Management",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-20/itandehui-cruz-portrait.jpg"
+      },
+      {
+        "number": 2,
+        "name": "Sophia Magaña",
+        "letter": "H",
+        "major": "Political Science",
+        "minor": "Law, Jurisprudence, and the State",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Panamanian Mexican",
+        "photo": "/images/sisters/line-20/sophia-magana-portrait.jpg"
+      },
+      {
+        "number": 3,
+        "name": "Jennifer Cruz",
+        "letter": "R",
+        "major": "Mechanical Engineering",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-20/jennifer-cruz-portrait.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Dana Gonzalez-Parra",
+        "letter": "C",
+        "major": "Economics",
+        "minor": "Public Health",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-20/dana-gonzalez-parra-original.jpg"
+      },
+      {
+        "number": 5,
+        "name": "Emily Hernandez",
+        "letter": "P",
+        "major": "Management Information Systems",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-20/emily-hernandez-portrait.jpg"
+      },
+      {
+        "number": 6,
+        "name": "Stephanie Rios Medina",
+        "letter": "U",
+        "major": "International Affairs and Portuguese",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-20/stephanie-rios-medina-portrait.jpg"
+      },
+      {
+        "number": 7,
+        "name": "Miranda Brito",
+        "letter": "S",
+        "major": "Spanish & Psychology",
+        "minor": "Personal Health & Well-Being and Educational Psychology",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican American",
+        "photo": "/images/sisters/line-20/miranda-brito-portrait.jpg"
+      },
+      {
+        "number": 8,
+        "name": "Marlena Isabel Padilla",
+        "letter": "P",
+        "major": "Economics",
+        "minor": "Consumer Economics",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-20/marlena-isabel-padilla-portrait.jpg"
+      },
+      {
+        "number": 9,
+        "name": "Glenda Vicente",
+        "letter": "C",
+        "major": "Accounting",
+        "minor": "Spanish and Sports Management",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Guatemalan",
+        "photo": "/images/sisters/line-20/glenda-vicente-portrait.jpg"
+      },
+      {
+        "number": 10,
+        "name": "Melissa Lugo",
+        "letter": "B",
+        "major": "Political Science",
+        "minor": "Law, Jurisprudence, and the State & International Affairs",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-20/melissa-lugo-portrait.jpg"
+      },
+      {
+        "number": 11,
+        "name": "Malena Clavijo",
+        "letter": "A",
+        "major": "Nutritional Sciences",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Colombian American",
+        "photo": "/images/sisters/line-20/malena-clavijo-portrait.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "line-21",
+    "kind": "line",
+    "number": 21,
+    "name": "La Resiliencia Imparable",
+    "date": "March 28, 2026",
+    "semester": null,
+    "published": true,
+    "photo": "/images/sisters/line-21/group.png",
+    "sisters": [
+      {
+        "number": 1,
+        "name": "Miranda Garcia",
+        "letter": "I",
+        "major": "Human Development and Family Science",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-21/miranda-garcia.png"
+      },
+      {
+        "number": 2,
+        "name": "Carina Perez-Tomas",
+        "letter": "I",
+        "major": "Political Science and Criminal Justice",
+        "minor": "Chinese Language and Literature,WSMT",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Guatemalan",
+        "photo": "/images/sisters/line-21/carina-perez-tomas.png"
+      },
+      {
+        "number": 3,
+        "name": "Miriam Haralson",
+        "letter": "A",
+        "major": "Psychology",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Guatemalan",
+        "photo": "/images/sisters/line-21/miriam-haralson.jpg"
+      },
+      {
+        "number": 4,
+        "name": "Melissa Gabriel Juarez",
+        "letter": "D",
+        "major": "Nutritional Sciences",
+        "minor": null,
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-21/melissa-gabriel-juarez.png"
+      },
+      {
+        "number": 5,
+        "name": "Alison Gomez-Cortes",
+        "letter": "V",
+        "major": "Consumer Economics and Political Science",
+        "minor": "Spanish",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican and Honduran",
+        "photo": "/images/sisters/line-21/alison-gomez-cortes.jpg"
+      },
+      {
+        "number": 6,
+        "name": "Denisse Galvan-Aguirre",
+        "letter": "N",
+        "major": "Psychology and Social Work",
+        "minor": "Women and Gender Studies",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/line-21/denisse-galvan-aguirre.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "bonus-sisters",
+    "kind": "bonus",
+    "number": null,
+    "name": "Bonus Sisters",
+    "date": null,
+    "semester": null,
+    "published": true,
+    "photo": null,
+    "sisters": [
+      {
+        "number": null,
+        "name": "Lila Parra Hardy",
+        "letter": "M",
+        "major": "Business Management",
+        "minor": "Music Business",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": null,
+        "photo": "/images/sisters/bonus-sisters/lila-parra-hardy.jpg",
+        "notes": [
+          "Kennesaw State University",
+          "Epsilon Alpha Chapter",
+          "Ace of Founding Line, Spring 2009"
+        ]
+      },
+      {
+        "number": null,
+        "name": "Camila Merino",
+        "letter": "A",
+        "major": "International Affairs",
+        "minor": "French",
+        "certificate": null,
+        "postGrad": null,
+        "ethnicity": "Mexican",
+        "photo": "/images/sisters/bonus-sisters/camila-merino.jpg",
+        "notes": [
+          "Kennesaw State University",
+          "Epsilon Alpha Chapter",
+          "Deuce of Line 14, Spring 2023"
+        ]
+      }
+    ]
+  }
+]

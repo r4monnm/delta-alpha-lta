@@ -1,0 +1,582 @@
+{
+  "delta-alpha": {
+    "title": "Delta Alpha",
+    "headline": "Delta *Alpha*",
+    "photos": [
+      {
+        "src": "/images/media/delta-alpha/01.jpg",
+        "alt": "Sisters in white dresses lining both sides of a garden staircase behind a statue"
+      },
+      {
+        "src": "/images/media/delta-alpha/02.jpg",
+        "alt": "Sisters in burgundy letter shirts posing playfully under the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/03.jpg",
+        "alt": "Sisters in white dresses standing along a curved garden stair rail"
+      },
+      {
+        "src": "/images/media/delta-alpha/04.jpg",
+        "alt": "Fifteen sisters in burgundy letter shirts linking arms in three rows on campus steps"
+      },
+      {
+        "src": "/images/media/delta-alpha/05.jpg",
+        "alt": "Sisters laughing together in a huddle at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/06.jpg",
+        "alt": "Three rows of sisters in burgundy letter shirts linking their hands into peaks"
+      },
+      {
+        "src": "/images/media/delta-alpha/07.jpg",
+        "alt": "Nine sisters in white dresses arm in arm on a garden lawn"
+      },
+      {
+        "src": "/images/media/delta-alpha/08.jpg",
+        "alt": "Fifteen sisters in burgundy letter shirts in front of a white-columned building"
+      },
+      {
+        "src": "/images/media/delta-alpha/09.jpg",
+        "alt": "Nine sisters in white dresses walking hand in hand across a lawn"
+      },
+      {
+        "src": "/images/media/delta-alpha/10.jpg",
+        "alt": "Six sisters in letter shirts posing across the steps of the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/11.jpg",
+        "alt": "Six sisters in letter shirts smiling side by side in front of a hedge"
+      },
+      {
+        "src": "/images/media/delta-alpha/12.jpg",
+        "alt": "Sisters hugging and laughing at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/13.jpg",
+        "alt": "Six sisters crouched close together beneath the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/14.jpg",
+        "alt": "Six sisters standing arm in arm at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/15.jpg",
+        "alt": "Six sisters linking their hands into peaks in front of a hedge"
+      },
+      {
+        "src": "/images/media/delta-alpha/16.jpg",
+        "alt": "Six sisters holding one bell rope together"
+      },
+      {
+        "src": "/images/media/delta-alpha/17.jpg",
+        "alt": "Six sisters looking at one another and smiling in front of a hedge"
+      },
+      {
+        "src": "/images/media/delta-alpha/18.jpg",
+        "alt": "Sisters in black dresses gathered on the steps of the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/19.jpg",
+        "alt": "Sisters in black dresses and sunglasses striking poses on campus steps"
+      },
+      {
+        "src": "/images/media/delta-alpha/20.jpg",
+        "alt": "Sisters in black dresses posed across the steps of a yellow-toned columned building"
+      },
+      {
+        "src": "/images/media/delta-alpha/21.jpg",
+        "alt": "Six sisters in black dresses in front of a campus fountain"
+      },
+      {
+        "src": "/images/media/delta-alpha/22.jpg",
+        "alt": "Sisters in red and black jumping at Sanford Stadium"
+      },
+      {
+        "src": "/images/media/delta-alpha/23.jpg",
+        "alt": "Sisters in red and black mid-jump below the Sanford Stadium sign"
+      },
+      {
+        "src": "/images/media/delta-alpha/24.jpg",
+        "alt": "Sisters in red and black standing in a V shape at Sanford Stadium"
+      },
+      {
+        "src": "/images/media/delta-alpha/25.jpg",
+        "alt": "Two rows of sisters in red and black at the stadium railing"
+      },
+      {
+        "src": "/images/media/delta-alpha/26.jpg",
+        "alt": "Sisters in red and black standing in a line below the Sanford Stadium sign"
+      },
+      {
+        "src": "/images/media/delta-alpha/27.jpg",
+        "alt": "Sisters lined up under the University of Georgia Sanford Stadium scoreboard, turned to the side"
+      },
+      {
+        "src": "/images/media/delta-alpha/28.jpg",
+        "alt": "Sisters lined up under the University of Georgia Sanford Stadium scoreboard, facing forward"
+      },
+      {
+        "src": "/images/media/delta-alpha/29.jpg",
+        "alt": "Sisters in rows below the Sanford Stadium sign, some with hands raised in peaks"
+      },
+      {
+        "src": "/images/media/delta-alpha/30.jpg",
+        "alt": "A long line of sisters in red, grey and black along the stadium railing"
+      },
+      {
+        "src": "/images/media/delta-alpha/31.jpg",
+        "alt": "A long line of sisters in burgundy letter shirts in front of a white campus building"
+      },
+      {
+        "src": "/images/media/delta-alpha/32.jpg",
+        "alt": "A large group of sisters jumping in front of a white campus building"
+      },
+      {
+        "src": "/images/media/delta-alpha/33.jpg",
+        "alt": "Two rows of sisters in letter shirts in front of a campus fountain"
+      },
+      {
+        "src": "/images/media/delta-alpha/34.jpg",
+        "alt": "Sisters in black dresses making playful faces at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/35.jpg",
+        "alt": "Sisters in black dresses posing together at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/36.jpg",
+        "alt": "Four sisters in black dresses posing between the columns of the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/37.jpg",
+        "alt": "Two sisters in black dresses touching palms at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/38.jpg",
+        "alt": "Two sisters in black dresses on either side of an Arch column"
+      },
+      {
+        "src": "/images/media/delta-alpha/39.jpg",
+        "alt": "Three sisters in black dresses embracing in a line at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/40.jpg",
+        "alt": "Three sisters in black dresses standing apart on the Arch steps"
+      },
+      {
+        "src": "/images/media/delta-alpha/41.jpg",
+        "alt": "Four sisters in black dresses linking their hands into peaks at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/42.jpg",
+        "alt": "Five sisters in black dresses lined up closely at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/43.jpg",
+        "alt": "Three sisters in black dresses arm in arm at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/44.jpg",
+        "alt": "Four sisters in black dresses, two touching palms, at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/45.jpg",
+        "alt": "Sisters in white dresses beneath the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/46.jpg",
+        "alt": "A larger group of sisters in white dresses beneath the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/47.jpg",
+        "alt": "Sisters in white dresses gathered close at the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/48.jpg",
+        "alt": "Three sisters in white dresses walking away down a shaded path, holding hands"
+      },
+      {
+        "src": "/images/media/delta-alpha/49.jpg",
+        "alt": "Sisters in white dresses jumping on a sunny campus lawn"
+      },
+      {
+        "src": "/images/media/delta-alpha/50.jpg",
+        "alt": "Sisters in white dresses in two rows in front of a campus fountain"
+      },
+      {
+        "src": "/images/media/delta-alpha/51.jpg",
+        "alt": "Sisters in white dresses spread through a garden behind a picket fence"
+      },
+      {
+        "src": "/images/media/delta-alpha/52.jpg",
+        "alt": "Sisters in white dresses standing arm in arm in a formal garden"
+      },
+      {
+        "src": "/images/media/delta-alpha/53.jpg",
+        "alt": "Sisters in white dresses lined up around a garden sundial"
+      },
+      {
+        "src": "/images/media/delta-alpha/54.jpg",
+        "alt": "Sisters in white dresses climbing a garden staircase in a line"
+      },
+      {
+        "src": "/images/media/delta-alpha/55.jpg",
+        "alt": "Two sisters in white dresses pressing their palms together"
+      },
+      {
+        "src": "/images/media/delta-alpha/56.jpg",
+        "alt": "Sisters in black dresses in a circle on a garden lawn, seen from above"
+      },
+      {
+        "src": "/images/media/delta-alpha/57.jpg",
+        "alt": "Sisters in black dresses huddled on a garden lawn, seen from behind"
+      },
+      {
+        "src": "/images/media/delta-alpha/58.jpg",
+        "alt": "Sisters in black dresses lining both sides of a garden staircase"
+      },
+      {
+        "src": "/images/media/delta-alpha/59.jpg",
+        "alt": "Nine sisters in black dresses linking hands around a garden sundial"
+      },
+      {
+        "src": "/images/media/delta-alpha/60.jpg",
+        "alt": "Five sisters in black dresses in front of a campus fountain"
+      },
+      {
+        "src": "/images/media/delta-alpha/61.jpg",
+        "alt": "Two sisters in black dresses back to back in front of a campus fountain"
+      },
+      {
+        "src": "/images/media/delta-alpha/62.jpg",
+        "alt": "One sister reaching toward a line of four others in front of a fountain"
+      },
+      {
+        "src": "/images/media/delta-alpha/63.jpg",
+        "alt": "One sister touching hands with a line of sisters in front of a fountain"
+      },
+      {
+        "src": "/images/media/delta-alpha/64.jpg",
+        "alt": "Sisters in black dresses striking poses on campus steps, one with an arm raised"
+      },
+      {
+        "src": "/images/media/delta-alpha/65.jpg",
+        "alt": "Sisters in black and white dresses in a circle on a lawn"
+      },
+      {
+        "src": "/images/media/delta-alpha/66.jpg",
+        "alt": "Sisters in black and white dresses beneath the UGA Arch"
+      },
+      {
+        "src": "/images/media/delta-alpha/67.jpg",
+        "alt": "A group of sisters in black and white dresses on the steps of the UGA Arch"
+      }
+    ]
+  },
+  "sisterhood": {
+    "title": "Sisterhood",
+    "headline": "*Sisterhood*",
+    "photos": [
+      {
+        "src": "/images/media/sisterhood/35.jpg",
+        "alt": "Six sisters in burgundy letter shirts sitting on a bench, laughing with each other"
+      },
+      {
+        "src": "/images/media/sisterhood/02.jpg",
+        "alt": "Sisters after a run holding a sign that reads Corriendo para nuestro legado, this is our legacy"
+      },
+      {
+        "src": "/images/media/sisterhood/01.jpg",
+        "alt": "Sisters in burgundy gathered outside a brick campus building"
+      },
+      {
+        "src": "/images/media/sisterhood/04.jpg",
+        "alt": "Sisters in winter coats linking hands outdoors on a cold day"
+      },
+      {
+        "src": "/images/media/sisterhood/05.jpg",
+        "alt": "Sisters in formal dresses reaching their hands together in front of a balloon arch"
+      },
+      {
+        "src": "/images/media/sisterhood/06.jpg",
+        "alt": "Ten sisters in burgundy letter sweatshirts standing in a line on a lawn"
+      },
+      {
+        "src": "/images/media/sisterhood/03.jpg",
+        "alt": "Four sisters beside a Lambda Theta Alpha display table"
+      },
+      {
+        "src": "/images/media/sisterhood/07.jpg",
+        "alt": "Sisters hugging and making peace signs in a classroom"
+      },
+      {
+        "src": "/images/media/sisterhood/36.jpg",
+        "alt": "Six sisters in burgundy letter shirts making their hand sign in front of a campus fountain"
+      },
+      {
+        "src": "/images/media/sisterhood/08.jpg",
+        "alt": "Sisters in letter shirts on a campus lawn, those in front linking their hands"
+      },
+      {
+        "src": "/images/media/sisterhood/09.jpg",
+        "alt": "Three sisters in burgundy touching hands on a campus lawn"
+      },
+      {
+        "src": "/images/media/sisterhood/10.jpg",
+        "alt": "Three sisters smiling at an outdoor table on campus"
+      },
+      {
+        "src": "/images/media/sisterhood/11.jpg",
+        "alt": "Three sisters in letter shirts behind a table of snacks"
+      },
+      {
+        "src": "/images/media/sisterhood/12.jpg",
+        "alt": "Sisters crowded together on a couch"
+      },
+      {
+        "src": "/images/media/sisterhood/13.jpg",
+        "alt": "Sisters pulling a rope during an outdoor game in the woods"
+      },
+      {
+        "src": "/images/media/sisterhood/14.jpg",
+        "alt": "A large group of sisters sitting close together indoors"
+      },
+      {
+        "src": "/images/media/sisterhood/15.jpg",
+        "alt": "A large group of sisters posing together on a stage"
+      },
+      {
+        "src": "/images/media/sisterhood/16.jpg",
+        "alt": "Sisters gathered around a pool table"
+      },
+      {
+        "src": "/images/media/sisterhood/17.jpg",
+        "alt": "Sisters arm in arm at an outdoor campus event with balloons"
+      },
+      {
+        "src": "/images/media/sisterhood/18.jpg",
+        "alt": "Sisters in letter shirts strolling in a line at an outdoor cookout"
+      },
+      {
+        "src": "/images/media/sisterhood/19.jpg",
+        "alt": "Six sisters making hand signs in a hotel room"
+      },
+      {
+        "src": "/images/media/sisterhood/20.jpg",
+        "alt": "Sisters on a staircase holding large letters that spell LTA"
+      },
+      {
+        "src": "/images/media/sisterhood/21.jpg",
+        "alt": "Five sisters in burgundy letter shirts on the steps of the UGA Arch"
+      },
+      {
+        "src": "/images/media/sisterhood/22.jpg",
+        "alt": "Sisters gathered around a restaurant table"
+      },
+      {
+        "src": "/images/media/sisterhood/23.jpg",
+        "alt": "A sister in a graduation cap cheering beside a row of graduates"
+      },
+      {
+        "src": "/images/media/sisterhood/24.jpg",
+        "alt": "Sisters in black sitting around a restaurant table"
+      },
+      {
+        "src": "/images/media/sisterhood/25.jpg",
+        "alt": "Five sisters in burgundy jackets lined up at night"
+      },
+      {
+        "src": "/images/media/sisterhood/26.jpg",
+        "alt": "Two sisters in tie-dye shirts framed by a pink hoop"
+      },
+      {
+        "src": "/images/media/sisterhood/27.jpg",
+        "alt": "Eight sisters in business clothes posing together"
+      },
+      {
+        "src": "/images/media/sisterhood/28.jpg",
+        "alt": "Sisters gathered in a colorful restaurant"
+      },
+      {
+        "src": "/images/media/sisterhood/29.jpg",
+        "alt": "Five sisters outdoors on campus, one making a hand sign"
+      },
+      {
+        "src": "/images/media/sisterhood/30.jpg",
+        "alt": "Eight sisters in black linking their hands on the steps of the UGA Arch"
+      },
+      {
+        "src": "/images/media/sisterhood/31.jpg",
+        "alt": "Sisters laughing as they pull a bell rope together"
+      },
+      {
+        "src": "/images/media/sisterhood/32.jpg",
+        "alt": "Four sisters sitting on a blanket on a lawn"
+      },
+      {
+        "src": "/images/media/sisterhood/33.jpg",
+        "alt": "A large group of sisters in letter shirts on a wide campus lawn"
+      },
+      {
+        "src": "/images/media/sisterhood/34.jpg",
+        "alt": "A large group of sisters in burgundy in a classroom"
+      }
+    ]
+  },
+  "community-service": {
+    "title": "Community Service",
+    "headline": "Community *Service*",
+    "photos": [
+      {
+        "src": "/images/media/community-service/01.jpg",
+        "alt": "Three sisters visiting with four older women in a community room"
+      },
+      {
+        "src": "/images/media/community-service/02.jpg",
+        "alt": "A hand holding a red St. Jude Children's Research Hospital balloon"
+      },
+      {
+        "src": "/images/media/community-service/03.jpg",
+        "alt": "Two sisters holding handmade coloring books"
+      },
+      {
+        "src": "/images/media/community-service/04.jpg",
+        "alt": "Volunteers in orange vests beneath an Adopt-A-Highway sign"
+      },
+      {
+        "src": "/images/media/community-service/05.jpg",
+        "alt": "Sisters holding bright signs that cheer on walkers on a city sidewalk"
+      },
+      {
+        "src": "/images/media/community-service/06.jpg",
+        "alt": "Sisters posing with a baseball mascot on a motorcycle at a charity walk"
+      },
+      {
+        "src": "/images/media/community-service/07.jpg",
+        "alt": "A sister in a Keep Athens Beautiful volunteer vest, hands raised in a peak"
+      },
+      {
+        "src": "/images/media/community-service/08.jpg",
+        "alt": "Sisters under a tent at an outdoor fundraiser"
+      },
+      {
+        "src": "/images/media/community-service/09.jpg",
+        "alt": "Sisters in burgundy at the entrance to Zoo Atlanta"
+      },
+      {
+        "src": "/images/media/community-service/10.jpg",
+        "alt": "Four sisters beside a statue outside St. Jude Children's Research Hospital"
+      },
+      {
+        "src": "/images/media/community-service/11.jpg",
+        "alt": "Sisters gathered under an outdoor shelter"
+      },
+      {
+        "src": "/images/media/community-service/12.jpg",
+        "alt": "Two sisters in orange vests with a trash bag during a cleanup"
+      },
+      {
+        "src": "/images/media/community-service/13.jpg",
+        "alt": "Sisters holding We love St. Jude signs at a walk"
+      },
+      {
+        "src": "/images/media/community-service/14.jpg",
+        "alt": "A sister writing Happy Holidays on a yellow card"
+      },
+      {
+        "src": "/images/media/community-service/15.jpg",
+        "alt": "Three photos of sisters stretching, running and posing at a road race"
+      },
+      {
+        "src": "/images/media/community-service/16.jpg",
+        "alt": "Sisters in winter coats linking hands beside a fence"
+      }
+    ]
+  },
+  "greek-unity": {
+    "title": "Greek Unity",
+    "headline": "Greek *Unity*",
+    "photos": [
+      {
+        "src": "/images/media/greek-unity/16.jpg",
+        "alt": "Delta Alpha sisters holding red and white flowers in front of a row of fraternity brothers, with balloons that read 1975"
+      },
+      {
+        "src": "/images/media/greek-unity/17.jpg",
+        "alt": "Members of many fraternities and sororities posing on a wide indoor staircase"
+      },
+      {
+        "src": "/images/media/greek-unity/18.jpg",
+        "alt": "Members of several fraternities and sororities at the Multicultural Greek Council Lock-In Against Hazing"
+      },
+      {
+        "src": "/images/media/greek-unity/19.jpg",
+        "alt": "Two sisters and a fraternity brother on stage at the Order of Omega Spring 2026 initiation"
+      },
+      {
+        "src": "/images/media/greek-unity/20.jpg",
+        "alt": "Four sisters and a friend in an alpha Kappa Delta Phi sweatshirt in front of a Georgia bulldog mural"
+      },
+      {
+        "src": "/images/media/greek-unity/01.jpg",
+        "alt": "A large group standing on the porch of a fraternity house"
+      },
+      {
+        "src": "/images/media/greek-unity/02.png",
+        "alt": "Members of several Greek organizations posing in a lecture hall"
+      },
+      {
+        "src": "/images/media/greek-unity/03.jpg",
+        "alt": "Members of several Greek organizations around an outdoor table"
+      },
+      {
+        "src": "/images/media/greek-unity/04.jpg",
+        "alt": "Students in front of a Día de Muertos banner"
+      },
+      {
+        "src": "/images/media/greek-unity/05.jpg",
+        "alt": "Sisters and friends outside a campus building"
+      },
+      {
+        "src": "/images/media/greek-unity/06.jpg",
+        "alt": "Sisters and friends on roller skates at a rink"
+      },
+      {
+        "src": "/images/media/greek-unity/07.jpg",
+        "alt": "Members of Greek organizations in red and black in an auditorium"
+      },
+      {
+        "src": "/images/media/greek-unity/08.jpg",
+        "alt": "Students from several organizations on the steps of a brick building"
+      },
+      {
+        "src": "/images/media/greek-unity/09.jpg",
+        "alt": "Students and two children at a holiday gathering"
+      },
+      {
+        "src": "/images/media/greek-unity/10.jpg",
+        "alt": "Women from several organizations making hand signs in a classroom"
+      },
+      {
+        "src": "/images/media/greek-unity/11.jpg",
+        "alt": "Six women smiling on an athletic field, three in burgundy letter shirts"
+      },
+      {
+        "src": "/images/media/greek-unity/12.jpg",
+        "alt": "A large group at a bowling alley"
+      },
+      {
+        "src": "/images/media/greek-unity/13.jpg",
+        "alt": "A large group posing together indoors at night"
+      },
+      {
+        "src": "/images/media/greek-unity/14.jpg",
+        "alt": "Four sisters in burgundy jackets behind three men in yellow letter shirts"
+      },
+      {
+        "src": "/images/media/greek-unity/15.jpg",
+        "alt": "Students from several organizations making hand signs in a meeting room"
+      }
+    ]
+  }
+}

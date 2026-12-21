@@ -1,0 +1,134 @@
+{
+  "status": "The *La Mujer Universal* Scholarship application period is now **CLOSED**! Thank you to all those who applied! Check back for our next application period.",
+  "recipients": [
+    {
+      "year": "2023",
+      "name": "Ikeoluwa Ojo",
+      "quote": "I’ve learned more about how the people around me are also battling their own insecurities that arise from having darker skin. These vulnerable interactions inspire me... I hope to continue with the space I’ve created, to inform about colorism and give a platform for others to share their experiences.",
+      "college": "University of Georgia",
+      "photo": "/images/about/scholarship/02.jpg"
+    },
+    {
+      "year": "2022",
+      "name": "Karen Tejada",
+      "quote": "I try to demonstrate the qualities of a Universal Woman every day because I want to pave the way for others.... A true trailblazer is someone who not only sets the example for others and demonstrates leadership but also uses kindness and courage to help others pave their own path.",
+      "college": "University of Georgia",
+      "photo": "/images/about/scholarship/03.jpg"
+    },
+    {
+      "year": "2021",
+      "name": "Carolina Orduno",
+      "quote": "As a first generation college student, I hope my service project will inspire the Hispanic students to continue and most importantly, complete their education. I want to reassure them that they are also capable of accomplishing something beyond themselves.",
+      "college": "Emory University",
+      "photo": "/images/about/scholarship/04.png"
+    }
+  ],
+  "winners": [
+    {
+      "year": "2023",
+      "name": "Ikeoluwa Ojo",
+      "college": "University of Georgia",
+      "grant": false
+    },
+    {
+      "year": "2022",
+      "name": "Karen Tejada",
+      "college": "University of Georgia",
+      "grant": false
+    },
+    {
+      "year": "2021",
+      "name": "Carolina Orduno",
+      "college": "Emory University",
+      "grant": false
+    },
+    {
+      "year": "2021",
+      "name": "Kayla Street",
+      "college": "Columbus State University",
+      "grant": true
+    },
+    {
+      "year": "2021",
+      "name": "Jennifer Tenorio",
+      "college": "University of Georgia",
+      "grant": true
+    },
+    {
+      "year": "2020",
+      "name": "Laura Alcantar",
+      "college": "Georgia State University",
+      "grant": false
+    },
+    {
+      "year": "2019",
+      "name": "Tavaria Smith",
+      "college": "University of Georgia",
+      "grant": false
+    },
+    {
+      "year": "2018",
+      "name": "Gabriela Martinez",
+      "college": "Georgia State University",
+      "grant": false
+    },
+    {
+      "year": "2017",
+      "name": "Galilea Garcia",
+      "college": "University of Georgia",
+      "grant": false
+    },
+    {
+      "year": "2016",
+      "name": "Michaela Merida",
+      "college": "Loyola University",
+      "grant": false
+    },
+    {
+      "year": "2015",
+      "name": "Isabella Ceron",
+      "college": "University of Georgia",
+      "grant": false
+    },
+    {
+      "year": "2013",
+      "name": "Kelly Najar",
+      "college": "Louisiana State University",
+      "grant": false
+    },
+    {
+      "year": "2012",
+      "name": "Elizabeth Garibay",
+      "college": "Syracuse University",
+      "grant": false
+    },
+    {
+      "year": "2012",
+      "name": "Yamyly Chavez",
+      "college": "University of Georgia",
+      "grant": true
+    },
+    {
+      "year": "2012",
+      "name": "Nancy Covarrubias",
+      "college": "Berry College",
+      "grant": true
+    },
+    {
+      "year": "2011",
+      "name": "Gisela Duarte",
+      "college": "Gainesville State College",
+      "grant": false
+    }
+  ],
+  "grantNote": "Although not chosen as the overall winner, these applicants had remarkable qualifications, allotting them each a $250 grant toward their future education.",
+  "eligibility": [
+    "Be a self-identifying woman",
+    "Attend a public high school in the state of Georgia",
+    "Possess a minimum 3.0 GPA on a 4.0 scale (or equivalent)",
+    "Enroll in a 2 or 4-year accredited college/university for the upcoming academic school year",
+    "Be a U.S. Citizen, Permanent Legal Resident, DACA or Eligible Non-Citizen (as defined by FAFSA)",
+    "Have demonstrated qualities of La Mujer Universal"
+  ],
+  "closing": "La Mujer Universal is strong, proud, hardworking, and wise."
+}

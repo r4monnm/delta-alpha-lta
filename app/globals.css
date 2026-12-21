@@ -1,0 +1,204 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy: #660033;
+  --color-deep: #400020;
+  --color-plum: #692d49;
+  --color-mauve: #a1798c;
+  --color-pearl: #cccccc;
+  --color-charcoal: #545454;
+  --color-paper: #f7f5f6;
+  --font-display: var(--font-gelasio), Georgia, serif;
+  --font-sans: var(--font-asap), "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    color: var(--color-burgundy);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-mauve);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    ::before,
+    ::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 82rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+  }
+  .title {
+    font-size: clamp(2.5rem, 5.4vw, 4.5rem);
+  }
+  .prose p + p {
+    margin-top: 1.25em;
+  }
+  .prose strong {
+    color: var(--color-burgundy);
+    font-weight: 600;
+  }
+  .on-dark :focus-visible {
+    outline-color: #fff;
+  }
+  .hero-shade {
+    background:
+      linear-gradient(to top, rgb(20 0 10 / 0.92) 0%, rgb(40 0 20 / 0.55) 45%, rgb(64 0 32 / 0.35) 100%),
+      linear-gradient(to right, rgb(64 0 32 / 0.6), rgb(64 0 32 / 0) 75%);
+  }
+}
+
+@layer components {
+  .pearl {
+    background: radial-gradient(circle at 35% 30%, #fff 0%, #e3dfe1 45%, #a1798c 100%);
+  }
+  .timeline-track {
+    --edge: max(clamp(1.25rem, 4vw, 3.5rem), calc((100vw - 82rem) / 2 + 3.5rem));
+    padding-inline: var(--edge);
+    scroll-padding-inline: var(--edge);
+    scrollbar-color: var(--color-mauve) transparent;
+    scrollbar-width: thin;
+  }
+}
+
+@layer components {
+  /* Every photo on the home timeline has the same height and keeps its own shape. */
+  .timeline-line {
+    --photo: 12.5rem;
+    width: max(11.75rem, calc(var(--ratio) * var(--photo) + 1.25rem));
+  }
+  .timeline-photo {
+    height: var(--photo);
+    width: calc(var(--ratio) * var(--photo));
+  }
+  @media (min-width: 48rem) {
+    .timeline-line {
+      --photo: 15rem;
+    }
+  }
+  .article > * + * {
+    margin-top: 1.5rem;
+  }
+  .article-text {
+    max-width: 41rem;
+    margin-inline: auto;
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+  .article-text strong {
+    color: var(--color-burgundy);
+    font-weight: 600;
+  }
+  .article-text a {
+    color: var(--color-burgundy);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+  }
+  .article-text h2 {
+    margin-top: 4.5rem;
+    font-size: clamp(2.1rem, 4vw, 3rem);
+  }
+  .article-text h3 {
+    font-size: 1.6rem;
+  }
+  .article-text li {
+    padding-block: 0.85rem;
+    border-bottom: 1px solid var(--color-pearl);
+  }
+  .article-quote {
+    max-width: 62rem;
+    margin-block: 4.5rem !important;
+    margin-inline: auto;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4.8vw, 3.75rem);
+    font-style: italic;
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    text-align: center;
+    text-wrap: balance;
+    color: var(--color-burgundy);
+  }
+  .article-quote strong {
+    font-weight: 600;
+  }
+  .article-photos {
+    max-width: 60rem;
+    margin-block: 3.5rem !important;
+    margin-inline: auto;
+  }
+  .article-photos.is-pair {
+    display: grid;
+    gap: 2rem;
+  }
+  @media (min-width: 48rem) {
+    .article-photos.is-pair {
+      grid-template-columns: 1fr 1fr;
+      align-items: end;
+    }
+  }
+}
+
+@layer components {
+  /* The thread that runs behind the pearls on the Sisters timeline. */
+  .strand::before {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    left: calc(clamp(1.25rem, 4vw, 3.5rem) + 0.625rem);
+    width: 1px;
+    background: var(--color-mauve);
+  }
+  @media (min-width: 48rem) {
+    .strand::before {
+      left: 50%;
+    }
+  }
+}
+
+@layer components {
+  /* Rows of whole, uncropped photos: each grows in proportion to its shape. */
+  .gallery > li {
+    flex: var(--ratio) 1 calc(var(--ratio) * 6.5rem);
+    max-width: calc(var(--ratio) * 26rem);
+  }
+  @media (min-width: 48rem) {
+    .gallery > li {
+      flex-basis: calc(var(--ratio) * 15rem);
+    }
+  }
+  .gallery::after {
+    content: "";
+    flex: 1000 1 0;
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "chapterName": "Delta Alpha Chapter",
+  "organization": "Lambda Theta Alpha Latin Sorority, Inc.",
+  "university": "University of Georgia",
+  "motto": "Latin by tradition, not by definition",
+  "stats": {
+    "founded": {
+      "label": "Founded",
+      "value": "April 10, 2005"
+    },
+    "lines": {
+      "label": "lines",
+      "value": "21"
+    },
+    "sisters": {
+      "label": "sisters",
+      "value": "96"
+    }
+  },
+  "principles": [
+    {
+      "word": "Unity",
+      "photo": "/images/home/unity.jpg",
+      "focus": "62% 50%",
+      "alt": "Six sisters holding one bell rope together",
+      "description": ""
+    },
+    {
+      "word": "Love",
+      "photo": "/images/home/love-arch.jpg",
+      "focus": "49% 50%",
+      "alt": "Sisters linking arms and laughing together under the UGA Arch",
+      "description": ""
+    },
+    {
+      "word": "Respect",
+      "photo": "/images/home/respect.jpg",
+      "focus": "52% 50%",
+      "alt": "Two sisters in white dresses pressing their palms together",
+      "description": ""
+    }
+  ],
+  "social": [
+    {
+      "name": "Instagram",
+      "handle": "@lta_deltaalpha",
+      "url": "https://www.instagram.com/lta_deltaalpha/"
+    },
+    {
+      "name": "TikTok",
+      "handle": "@lta_deltaalpha",
+      "url": "https://www.tiktok.com/@lta_deltaalpha"
+    },
+    {
+      "name": "Facebook",
+      "handle": "LTA.DeltaAlpha",
+      "url": "https://www.facebook.com/LTA.DeltaAlpha/"
+    }
+  ],
+  "interestForm": {
+    "question": "Interested in LTA?",
+    "label": "Interest Form",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdlxgGbf_79bEdi7AO2mVfvNhj8QyfdQgFjFXuIWzGZxB82-w/viewform"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "overview": "/about",
+      "children": [
+        {
+          "label": "National History",
+          "href": "/about/national-history"
+        },
+        {
+          "label": "Chapter History",
+          "href": "/about/chapter-history"
+        },
+        {
+          "label": "Chapter Awards",
+          "href": "/about/chapter-awards"
+        },
+        {
+          "label": "La Mujer Universal",
+          "href": "/about/la-mujer-universal"
+        }
+      ]
+    },
+    {
+      "label": "Sisters",
+      "overview": "/sisters",
+      "childrenFrom": "lines"
+    },
+    {
+      "label": "Media",
+      "children": [
+        {
+          "label": "Delta Alpha",
+          "href": "/media/delta-alpha"
+        },
+        {
+          "label": "Sisterhood",
+          "href": "/media/sisterhood"
+        },
+        {
+          "label": "Community Service",
+          "href": "/media/community-service"
+        },
+        {
+          "label": "Greek Unity",
+          "href": "/media/greek-unity"
+        },
+        {
+          "label": "Videos",
+          "href": "/media/videos"
+        }
+      ]
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact"
+    }
+  ]
+}

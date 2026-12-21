@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.vercel
+.env*
+.DS_Store
+next-env.d.ts
+*.tsbuildinfo
+# local archive of the old site: source material, not part of the website
+/archive
+/.cache
+/scripts/scrape.py
+/previews
+/SITE_REPORT.md

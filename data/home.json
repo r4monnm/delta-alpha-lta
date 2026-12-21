@@ -1,0 +1,13 @@
+{
+  "introPhoto": {
+    "src": "/images/home/chapter.jpg",
+    "alt": "Fifteen Delta Alpha sisters in burgundy letter shirts on the steps of a white-columned campus building"
+  },
+  "mediaPreview": [
+    { "label": "Sisterhood", "href": "/media/sisterhood", "photo": "/images/home/sisterhood.jpg", "alt": "Sisters laughing as they pull a bell rope together" },
+    { "label": "Delta Alpha", "href": "/media/delta-alpha", "photo": "/images/home/delta-alpha.jpg", "alt": "Sisters posing under the UGA Arch" },
+    { "label": "Community Service", "href": "/media/community-service", "photo": "/images/home/community-service.jpg", "alt": "Two sisters holding handmade coloring books" },
+    { "label": "Greek Unity", "href": "/media/greek-unity", "photo": "/images/home/greek-unity.jpg", "alt": "Six women smiling on an athletic field, three in burgundy letter shirts" },
+    { "label": "Videos", "href": "/media/videos", "photo": "/images/home/videos.jpg", "alt": "A large group of sisters jumping in front of a campus building" }
+  ]
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "group": "Salutes",
+    "tagline": "Poetry in Motion",
+    "videos": [
+      {
+        "id": "tORhqFFs6pE",
+        "title": "2010 National Convention - Line 5 Salute",
+        "thumbnail": "/images/media/videos/tORhqFFs6pE.jpg"
+      },
+      {
+        "id": "Kwri2K6bzYM",
+        "title": "2018 MGC Showcase - Delta Alpha Chapter",
+        "thumbnail": "/images/media/videos/Kwri2K6bzYM.jpg"
+      }
+    ]
+  },
+  {
+    "group": "Strolls",
+    "tagline": "LINE DANCES IN UNISON",
+    "videos": [
+      {
+        "id": "kVME782c45Q",
+        "title": "2011 LSU Showdown - LTA Stroll #3",
+        "thumbnail": "/images/media/videos/kVME782c45Q.jpg"
+      },
+      {
+        "id": "6ocLkD4JiSo",
+        "title": "2013 LSU Showdown - LTA Stroll #3",
+        "thumbnail": "/images/media/videos/6ocLkD4JiSo.jpg"
+      },
+      {
+        "id": "Bvi-DldfOMI",
+        "title": "2014 LSU Showdown - LTA Stroll #2",
+        "thumbnail": "/images/media/videos/Bvi-DldfOMI.jpg"
+      }
+    ]
+  }
+]
