@@ -24,6 +24,6 @@ The year 1975 saw the birth of what started as a vision - an idea of an organiza
 - **Principles**: Unity, Love, and Respect
 - **Symbols:** La Perla (The Pearl), La Palma (The Palm Tree), La Concha (The Shell), La Luna (The Moon)
 - **Goals:** Scholarly excellence, empowerment of the universal woman, cultural and political awareness, and community activism
-- **National Philanthropy:** St. Jude Children’s Research Hospital
+- **National Philanthropy:** St. Jude Children’s Research Hospital & LTA Foundation
 - **Tradition:** Members have a hand sign and traditional call. We do not step, but we do salute and stroll.
 - **Chapters:** We have over 175 established undergraduate and alumnae chapters all over the U.S. and Puerto Rico
