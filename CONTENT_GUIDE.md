@@ -96,7 +96,7 @@ Add an entry to `data/awards.json`. The oldest award comes first:
 }
 ```
 
-`**two stars**` makes text bold. Put a backslash before quotation marks inside text, as shown. Use `null` for `photo` if there is none.
+`**two stars**` makes text bold. The first bold phrase is also the award's heading on the timeline. Put a backslash before quotation marks inside text, as shown. Use `null` for `photo` if there is none.
 
 ## Other updates
 
@@ -108,7 +108,6 @@ Add an entry to `data/awards.json`. The oldest award comes first:
 | Interest Form link | `interestForm` in `data/site.json` |
 | Home page gallery photos | `data/home.json` |
 | Scholarship status, recipients, winners, rules | `data/scholarship.json` |
-| Sister Spotlight profiles | `data/spotlights.json` |
 | Videos | `data/videos.json` (the `id` is the end of the YouTube link) |
 
 In headlines, `*one star*` makes a word italic.

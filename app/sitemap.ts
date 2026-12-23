@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...aboutPages.map((p) => p.href),
     "/sisters",
     ...lines.map((l) => `/sisters/${l.slug}`),
-    "/sisters/sister-spotlight",
     ...Object.keys(galleries).map((g) => `/media/${g}`),
     "/media/videos",
     "/contact",

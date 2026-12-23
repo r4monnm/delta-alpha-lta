@@ -202,3 +202,22 @@
     flex: 1000 1 0;
   }
 }
+
+@layer components {
+  /* The opened photo fills the space it has and always shows whole. */
+  .lightbox {
+    --around-x: 2rem;
+    --around-y: 11rem;
+  }
+  .lightbox-photo {
+    width: min(100vw - var(--around-x), (100dvh - var(--around-y)) * var(--ratio), var(--largest));
+    height: auto;
+    aspect-ratio: var(--ratio);
+  }
+  @media (min-width: 48rem) {
+    .lightbox {
+      --around-x: 11rem;
+      --around-y: 7rem;
+    }
+  }
+}
